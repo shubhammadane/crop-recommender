@@ -1,0 +1,92 @@
+{
+  "Nashik": {
+    "primary_crops": ["Grapes", "Onion", "Tomato"],
+    "secondary_crops": ["Wheat", "Soybean", "Sunflower"],
+    "suitable_crops": ["Maize", "Jowar", "Chickpea"]
+  },
+  "Nagpur": {
+    "primary_crops": ["Oranges", "Cotton", "Soybean"],
+    "secondary_crops": ["Wheat", "Jowar", "Chickpea"],
+    "suitable_crops": ["Maize", "Sunflower", "Pigeonpea"]
+  },
+  "Pune": {
+    "primary_crops": ["Sugarcane", "Wheat", "Soybean"],
+    "secondary_crops": ["Grapes", "Onion", "Tomato"],
+    "suitable_crops": ["Maize", "Jowar", "Chickpea"]
+  },
+  "Kolhapur": {
+    "primary_crops": ["Sugarcane", "Rice", "Turmeric"],
+    "secondary_crops": ["Wheat", "Soybean", "Onion"],
+    "suitable_crops": ["Maize", "Jowar", "Pigeonpea"]
+  },
+  "Aurangabad": {
+    "primary_crops": ["Cotton", "Soybean", "Jowar"],
+    "secondary_crops": ["Wheat", "Onion", "Sunflower"],
+    "suitable_crops": ["Maize", "Chickpea", "Pigeonpea"]
+  },
+  "Maharashtra": {
+    "primary_crops": ["Sugarcane", "Cotton", "Soybean"],
+    "secondary_crops": ["Wheat", "Jowar", "Rice"],
+    "suitable_crops": ["Maize", "Pigeonpea", "Chickpea"]
+  },
+  "Punjab": {
+    "primary_crops": ["Wheat", "Rice", "Cotton"],
+    "secondary_crops": ["Maize", "Sugarcane", "Mustard"],
+    "suitable_crops": ["Sunflower", "Potato", "Onion"]
+  },
+  "Haryana": {
+    "primary_crops": ["Wheat", "Rice", "Mustard"],
+    "secondary_crops": ["Cotton", "Sugarcane", "Barley"],
+    "suitable_crops": ["Maize", "Sunflower", "Potato"]
+  },
+  "Uttar Pradesh": {
+    "primary_crops": ["Wheat", "Rice", "Sugarcane"],
+    "secondary_crops": ["Potato", "Maize", "Mustard"],
+    "suitable_crops": ["Pulses", "Oilseeds", "Vegetables"]
+  },
+  "Karnataka": {
+    "primary_crops": ["Rice", "Ragi", "Coffee"],
+    "secondary_crops": ["Sugarcane", "Cotton", "Groundnut"],
+    "suitable_crops": ["Maize", "Sunflower", "Pulses"]
+  },
+  "Tamil Nadu": {
+    "primary_crops": ["Rice", "Sugarcane", "Groundnut"],
+    "secondary_crops": ["Cotton", "Millets", "Pulses"],
+    "suitable_crops": ["Maize", "Sunflower", "Oilseeds"]
+  },
+  "Andhra Pradesh": {
+    "primary_crops": ["Rice", "Groundnut", "Cotton"],
+    "secondary_crops": ["Sugarcane", "Tobacco", "Chilli"],
+    "suitable_crops": ["Maize", "Pulses", "Oilseeds"]
+  },
+  "Gujarat": {
+    "primary_crops": ["Cotton", "Groundnut", "Wheat"],
+    "secondary_crops": ["Tobacco", "Sugarcane", "Mustard"],
+    "suitable_crops": ["Maize", "Pulses", "Oilseeds"]
+  },
+  "Rajasthan": {
+    "primary_crops": ["Wheat", "Barley", "Mustard"],
+    "secondary_crops": ["Cotton", "Pulses", "Maize"],
+    "suitable_crops": ["Millets", "Oilseeds", "Spices"]
+  },
+  "Madhya Pradesh": {
+    "primary_crops": ["Wheat", "Soybean", "Pulses"],
+    "secondary_crops": ["Cotton", "Sugarcane", "Mustard"],
+    "suitable_crops": ["Maize", "Oilseeds", "Millets"]
+  },
+  "West Bengal": {
+    "primary_crops": ["Rice", "Jute", "Tea"],
+    "secondary_crops": ["Potato", "Mustard", "Wheat"],
+    "suitable_crops": ["Maize", "Pulses", "Oilseeds"]
+  },
+  "Bihar": {
+    "primary_crops": ["Rice", "Wheat", "Maize"],
+    "secondary_crops": ["Pulses", "Oilseeds", "Sugarcane"],
+    "suitable_crops": ["Vegetables", "Fruits", "Millets"]
+  },
+  "Kerala": {
+    "primary_crops": ["Rubber", "Coconut", "Tea"],
+    "secondary_crops": ["Rice", "Spices", "Banana"],
+    "suitable_crops": ["Tapioca", "Pulses", "Vegetables"]
+  }
+}

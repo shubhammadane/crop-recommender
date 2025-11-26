@@ -1,0 +1,122 @@
+{
+  "Rice": {
+    "optimal_ph_range": [5.5, 6.5],
+    "preferred_soil_texture": ["Clay", "Clay Loam"],
+    "optimal_temperature_range": [20, 35],
+    "optimal_rainfall_range": [150, 300]
+  },
+  "Wheat": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Loam", "Clay Loam"],
+    "optimal_temperature_range": [15, 25],
+    "optimal_rainfall_range": [50, 100]
+  },
+  "Maize": {
+    "optimal_ph_range": [5.5, 7.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [18, 30],
+    "optimal_rainfall_range": [60, 120]
+  },
+  "Cotton": {
+    "optimal_ph_range": [5.5, 8.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [20, 35],
+    "optimal_rainfall_range": [50, 120]
+  },
+  "Sugarcane": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Clay", "Clay Loam"],
+    "optimal_temperature_range": [20, 35],
+    "optimal_rainfall_range": [150, 250]
+  },
+  "Soybean": {
+    "optimal_ph_range": [6.0, 7.0],
+    "preferred_soil_texture": ["Loam", "Clay Loam"],
+    "optimal_temperature_range": [20, 30],
+    "optimal_rainfall_range": [60, 100]
+  },
+  "Tomato": {
+    "optimal_ph_range": [6.0, 6.8],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [18, 27],
+    "optimal_rainfall_range": [60, 150]
+  },
+  "Potato": {
+    "optimal_ph_range": [5.0, 6.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [15, 20],
+    "optimal_rainfall_range": [50, 100]
+  },
+  "Onion": {
+    "optimal_ph_range": [6.0, 7.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [13, 24],
+    "optimal_rainfall_range": [30, 50]
+  },
+  "Grapes": {
+    "optimal_ph_range": [5.5, 6.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [15, 35],
+    "optimal_rainfall_range": [50, 100]
+  },
+  "Oranges": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [13, 35],
+    "optimal_rainfall_range": [100, 200]
+  },
+  "Mango": {
+    "optimal_ph_range": [5.5, 7.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [24, 30],
+    "optimal_rainfall_range": [75, 250]
+  },
+  "Banana": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Clay Loam", "Loam"],
+    "optimal_temperature_range": [20, 35],
+    "optimal_rainfall_range": [200, 250]
+  },
+  "Coconut": {
+    "optimal_ph_range": [5.0, 8.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [20, 32],
+    "optimal_rainfall_range": [150, 300]
+  },
+  "Groundnut": {
+    "optimal_ph_range": [5.5, 7.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [25, 35],
+    "optimal_rainfall_range": [50, 125]
+  },
+  "Chickpea": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [18, 26],
+    "optimal_rainfall_range": [40, 80]
+  },
+  "Pigeonpea": {
+    "optimal_ph_range": [5.0, 7.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [20, 35],
+    "optimal_rainfall_range": [60, 140]
+  },
+  "Sunflower": {
+    "optimal_ph_range": [6.0, 8.0],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [18, 30],
+    "optimal_rainfall_range": [50, 100]
+  },
+  "Mustard": {
+    "optimal_ph_range": [6.0, 7.5],
+    "preferred_soil_texture": ["Loam", "Clay Loam"],
+    "optimal_temperature_range": [10, 25],
+    "optimal_rainfall_range": [35, 50]
+  },
+  "Jowar": {
+    "optimal_ph_range": [5.5, 8.5],
+    "preferred_soil_texture": ["Sandy Loam", "Loam"],
+    "optimal_temperature_range": [25, 35],
+    "optimal_rainfall_range": [40, 100]
+  }
+}
